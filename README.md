@@ -19,17 +19,6 @@ AI and machine learning engineer focused on building resilient data pipelines, s
 
 ---
 
-### GitHub Activity
-
-<p align="left">
-  <img src="https://streak-stats.demolab.com/?user=Fausty099&theme=transparent&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fausty099/Fausty099/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fausty099/Fausty099/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/Fausty099/Fausty099/output/github-contribution-grid-snake.svg" />
-</picture>
 
 
 ![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Fausty099&theme=github-compact&hide_border=true)
