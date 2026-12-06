@@ -15,7 +15,7 @@ AI and machine learning engineer focused on building resilient data pipelines, s
 - 🌍 Based in Ghana · BSc Data Science & Analytics @ GCTU
 - ⚡ Project Manager for the AI Skills Initiative @ **MOONDOOG Technologies**
 - 🤝 Open to collaborating on AI/ML and data engineering projects
-- 📫 Reach me at [your-email@example.com](mailto:your-email@example.com)
+- 📫 Reach me at [your-email@example.com](mailto:afriyie.faustinaafia@gmail.com)
 
 ---
 
@@ -40,11 +40,9 @@ AI and machine learning engineer focused on building resilient data pipelines, s
 **Web & Databases**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 **Tools & Platforms**
