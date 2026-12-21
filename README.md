@@ -25,7 +25,7 @@ AI and machine learning engineer focused on building resilient data pipelines, s
 
 ### Tech Stack
 
-**Languages & AI / ML**
+**Languages & AI / ML**                                           
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
