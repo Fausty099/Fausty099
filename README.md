@@ -14,7 +14,7 @@ AI and machine learning engineer focused on building resilient data pipelines, s
 
 -  Based in Ghana · BSc Data Science & Analytics @ GCTU
 -  Open to collaborating on AI/ML and data engineering projects
-- 📫 Reach me at [afriyie.faustinaafia@gmail.com](mailto:afriyie.faustinaafia@gmail.com)
+-  Reach me at [afriyie.faustinaafia@gmail.com](mailto:afriyie.faustinaafia@gmail.com)
 
 ---
 
