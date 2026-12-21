@@ -13,7 +13,7 @@
 AI and machine learning engineer focused on building resilient data pipelines, spatiotemporal risk models, and production ML workflows. I work primarily with Python, scikit-learn, XGBoost, and SQL, and I care about data integrity, strict validation, and explainable outputs.
 
 -  Based in Ghana · BSc Data Science & Analytics @ GCTU
-- 🤝 Open to collaborating on AI/ML and data engineering projects
+-  Open to collaborating on AI/ML and data engineering projects
 - 📫 Reach me at [afriyie.faustinaafia@gmail.com](mailto:afriyie.faustinaafia@gmail.com)
 
 ---
