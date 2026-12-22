@@ -12,30 +12,36 @@
 
 AI and machine learning engineer focused on building resilient data pipelines, spatiotemporal risk models, and production ML workflows. I work primarily with Python, scikit-learn, XGBoost, and SQL, and I care about data integrity, strict validation, and explainable outputs.
 
--  Based in Ghana · BSc Data Science & Analytics
--  Open to collaborating on AI/ML and data engineering projects
--  Reach me at [afriyie.faustinaafia@gmail.com](mailto:afriyie.faustinaafia@gmail.com)
+- Based in Ghana · BSc Data Science & Analytics
+- Open to collaborating on AI/ML and data engineering projects
+- Reach me at [afriyie.faustinaafia@gmail.com](mailto:afriyie.faustinaafia@gmail.com)
 
 ---
-
-
 
 ![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Fausty099&theme=github-compact&hide_border=true)
+
 ---
 
-<br/>
+### 2026 Wrap
 
-<details open>
-<summary><b>2026 Engineering Wrap & Live Roast</b></summary>
-<br/>
-<p align="center">
-  <img src="./assets/2026-wrap.svg" alt="Fausty099 2026 Engineering Wrap & Live Roast" width="100%" />
-</p>
-</details>
+<!-- WRAP:START -->
+![Streak](https://img.shields.io/badge/Streak-16_Days-181717?style=flat-square&labelColor=24292F)
+![Tier](https://img.shields.io/badge/CommitTracker-Silver-111827?style=flat-square&labelColor=24292F)
+![Momentum](https://img.shields.io/badge/Momentum-84%2F100-181717?style=flat-square&labelColor=24292F)
+![Active Repo](https://img.shields.io/badge/Focus-llmops--rag--telemetry--pipeline-111827?style=flat-square&labelColor=24292F)
+
+> *"Sixteen consecutive days of commits while preaching strict validation and clean pipelines—yet 38% of your pushes happen past 10 PM GMT. Leading 100+ developers by day and mapping AST graphs at midnight is solid discipline, though logging off is not a breaking change."*
+
+- **Streak & Tier** · `16 days` active (Peak: `24 days`) · CommitTracker `Silver`
+- **2026 Output** · `640` contributions (`480` commits, `32` PRs) · Momentum `84/100`
+- **Current Focus** · `llmops-rag-telemetry-pipeline` · `38%` pushed after 10 PM GMT
+<!-- WRAP:END -->
+
+---
 
 ### Tech Stack
 
-**Languages & AI / ML**                                           
+**Languages & AI / ML**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
@@ -47,7 +53,6 @@ AI and machine learning engineer focused on building resilient data pipelines, s
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-
 **Web & Databases**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -55,7 +60,6 @@ AI and machine learning engineer focused on building resilient data pipelines, s
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
 
 **Tools & Platforms**
 
