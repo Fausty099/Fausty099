@@ -1,0 +1,58 @@
+<svg width="840" height="308" viewBox="0 0 840 308" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .serif { font-family: Georgia, "Times New Roman", serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Outer Obsidian Frame -->
+  <rect x="0.5" y="0.5" width="839" height="307" rx="12" fill="#0D1117" stroke="#30363D"/>
+
+  <!-- Header Bar -->
+  <text x="32" y="38" fill="#8B949E" font-size="11" font-weight="600" letter-spacing="1.6" class="sans">FAUSTY099  /  2026 ENGINEERING ARCHIVE</text>
+
+  <!-- Tier Pill (Top Right) -->
+  <rect x="652" y="20" width="156" height="26" rx="13" fill="#161B22" stroke="#30363D"/>
+  <circle cx="668" cy="33" r="3.5" fill="#8B949E"/>
+  <text x="680" y="37" fill="#E6EDF3" font-size="10.5" font-weight="600" letter-spacing="1" class="mono">WARMING UP</text>
+
+  <line x1="32" y1="58" x2="808" y2="58" stroke="#21262D" stroke-width="1"/>
+
+  <!-- Column 1: Streak -->
+  <text x="32" y="86" fill="#8B949E" font-size="10.5" font-weight="600" letter-spacing="1.2" class="sans">CURRENT STREAK</text>
+  <text x="32" y="122" fill="#F0F6FC" font-size="30" font-weight="600" class="sans">5<tspan font-size="16" fill="#8B949E" font-weight="400"> days</tspan></text>
+  <text x="32" y="144" fill="#8B949E" font-size="12" class="mono">Peak: 9d · CommitTracker</text>
+
+  <line x1="224" y1="74" x2="224" y2="152" stroke="#21262D" stroke-width="1"/>
+
+  <!-- Column 2: 2026 Output -->
+  <text x="248" y="86" fill="#8B949E" font-size="10.5" font-weight="600" letter-spacing="1.2" class="sans">2026 CONTRIBUTIONS</text>
+  <text x="248" y="122" fill="#F0F6FC" font-size="30" font-weight="600" class="sans">127</text>
+  <text x="248" y="144" fill="#8B949E" font-size="12" class="mono">117 commits · 0 PRs</text>
+
+  <line x1="440" y1="74" x2="440" y2="152" stroke="#21262D" stroke-width="1"/>
+
+  <!-- Column 3: Momentum Score -->
+  <text x="464" y="86" fill="#8B949E" font-size="10.5" font-weight="600" letter-spacing="1.2" class="sans">MOMENTUM SCORE</text>
+  <text x="464" y="122" fill="#F0F6FC" font-size="30" font-weight="600" class="sans">27<tspan font-size="16" fill="#8B949E" font-weight="400">/100</tspan></text>
+  <rect x="464" y="136" width="140" height="4" rx="2" fill="#21262D"/>
+  <rect x="464" y="136" width="38" height="4" rx="2" fill="#8B949E"/>
+
+  <line x1="632" y1="74" x2="632" y2="152" stroke="#21262D" stroke-width="1"/>
+
+  <!-- Column 4: Active Focus -->
+  <text x="654" y="86" fill="#8B949E" font-size="10.5" font-weight="600" letter-spacing="1.2" class="sans">ACTIVE FOCUS</text>
+  <text x="654" y="116" fill="#F0F6FC" font-size="14" font-weight="600" class="mono">My-portfolio-V1</text>
+  <text x="654" y="144" fill="#8B949E" font-size="12" class="mono">32% after 22:00 GMT</text>
+
+  <!-- Roast Editorial Panel -->
+  <rect x="32" y="168" width="776" height="114" rx="8" fill="#161B22" stroke="#21262D"/>
+  <text x="52" y="191" fill="#8B949E" font-size="10" font-weight="600" letter-spacing="1.4" class="sans">ADAPTIVE PROFILE ROAST  ·  CALIBRATED TO LIVE VELOCITY</text>
+  <text x="788" y="191" text-anchor="end" fill="#484F58" font-size="10" class="mono">22 DEC 2026 · 16:56 UTC</text>
+
+  <text x="52" y="218" fill="#E6EDF3" font-size="14" font-style="italic" class="serif">&quot;5 days in and still just shy of Bronze tier—warming up the local Python environment just</text>
+  <text x="52" y="240" fill="#E6EDF3" font-size="14" font-style="italic" class="serif">enough to keep CommitTracker polite before midnight GMT.&quot;</text>
+  <text x="52" y="262" fill="#E6EDF3" font-size="14" font-style="italic" class="serif"></text>
+</svg>
