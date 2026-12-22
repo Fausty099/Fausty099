@@ -7,7 +7,6 @@ on:
     branches: [main]
     paths-ignore:
       - "README.md"
-      - "assets/2026-wrap.svg"
   workflow_dispatch:
 
 permissions:
@@ -15,19 +14,19 @@ permissions:
   models: read
 
 jobs:
-  build-wrap-svg:
+  sync-wrap:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Profile Repo
         uses: actions/checkout@v4
 
-      - name: Generate Editorial Wrap SVG & Live Roast
+      - name: Sync Live 2026 Stats & Roast
         env:
           GH_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
           USERNAME: Fausty099
         run: |
           python3 - << 'EOF'
-          import html, json, os, textwrap, urllib.request
+          import json, os, re, urllib.parse, urllib.request
           from datetime import datetime, timezone
 
           token = os.environ["GH_TOKEN"]
@@ -35,7 +34,7 @@ jobs:
           headers = {
               "Authorization": f"Bearer {token}",
               "Content-Type": "application/json",
-              "User-Agent": f"{user}-editorial-wrap"
+              "User-Agent": f"{user}-wrap-sync"
           }
 
           def post_json(url, payload):
@@ -49,6 +48,11 @@ jobs:
               req = urllib.request.Request(url, headers=headers, method="GET")
               with urllib.request.urlopen(req, timeout=25) as resp:
                   return json.loads(resp.read().decode("utf-8"))
+
+          def flat_badge(label, value, color="181717"):
+              l = urllib.parse.quote(label.replace("-", "--").replace(" ", "_"))
+              v = urllib.parse.quote(value.replace("-", "--").replace(" ", "_"))
+              return f"https://img.shields.io/badge/{l}-{v}-{color}?style=flat-square&labelColor=24292F"
 
           # 1. Fetch 2026 Contribution Calendar via GraphQL
           query = """
@@ -142,36 +146,36 @@ jobs:
           ))
 
           if current_streak >= 30:
-              tier_name = "GOLD TIER"
-              accent = "#E3B341"
+              tier = "Gold"
+              tier_color = "111827"
               roast_angle = "30+ day Gold streak. Dryly roast her for treating sleep as optional and over-engineering pipelines past midnight."
           elif current_streak >= 15:
-              tier_name = "SILVER TIER"
-              accent = "#E6EDF3"
-              roast_angle = "Silver streak (15-29 days). Dryly roast her balancing 100+ student developers at MOONDOOG with late-night Python/AST builds and Windows setup quirks."
+              tier = "Silver"
+              tier_color = "111827"
+              roast_angle = "Silver streak (15-29 days). Dryly roast her balancing 100+ student developers at MOONDOOG with late-night Python/AST builds."
           elif current_streak >= 7:
-              tier_name = "BRONZE TIER"
-              accent = "#C9D1D9"
-              roast_angle = "Bronze streak (7-14 days). Acknowledge her steady shipping while teasing her for chasing CommitTracker tiers."
+              tier = "Bronze"
+              tier_color = "111827"
+              roast_angle = "Bronze streak (7-14 days). Acknowledge steady shipping while teasing her for chasing CommitTracker tiers."
           elif current_streak >= 2:
-              tier_name = "WARMING UP"
-              accent = "#8B949E"
-              roast_angle = "2-6 day streak, just shy of Bronze. Tease her for warming up slowly between GCTU Data Science coursework and MOONDOOG cohort coordination."
+              tier = "Warming Up"
+              tier_color = "181717"
+              roast_angle = "2-6 day streak, just shy of Bronze. Tease her for warming up slowly between GCTU Data Science coursework and cohort coordination."
           else:
-              tier_name = "IDLE · 0D"
-              accent = "#F85149"
-              roast_angle = "Streak reset to 0-1 days. Dryly call her out for letting CommitTracker go quiet while claiming to ship real-time intelligence systems."
+              tier = "Idle"
+              tier_color = "181717"
+              roast_angle = "Streak reset to 0-1 days. Dryly call her out for letting CommitTracker go quiet while claiming to build resilient data pipelines."
 
-          # 4. Generate Adaptive Roast via GitHub Models
+          # 4. Generate Dry-Wit, Calm Roast via GitHub Models
           fallbacks = {
-              "IDLE · 0D": f"Streak sitting at {current_streak} day(s) while claiming to architect real-time ML systems—{active_repo} appears to be on silent mode while you tell yourself tomorrow is Day 1.",
-              "WARMING UP": f"{current_streak} days in and still just shy of Bronze tier—warming up the local Python environment just enough to keep CommitTracker polite before midnight GMT.",
-              "BRONZE TIER": f"Cleared Bronze tier at {current_streak} consecutive days with {late_pct}% of commits landing after 10 PM GMT—proof that stubbornness and clean validation splits outlast sleep.",
-              "SILVER TIER": f"{current_streak} straight days of green squares while claiming to build quiet, leak-free pipelines—yet {late_pct}% of your pushes land after 10 PM GMT. Leading 100+ builders by day and mapping AST graphs at midnight is impressive, though logging off isn't a breaking change.",
-              "GOLD TIER": f"Gold tier unlocked at {current_streak} consecutive days and {total_contribs} contributions in 2026—at this point GitHub owes you equity and your laptop fan deserves hazard pay."
+              "Idle": f"Streak sitting at {current_streak} day(s) while claiming to build resilient ML workflows—{active_repo} appears to be on quiet mode while you tell yourself tomorrow is Day 1.",
+              "Warming Up": f"{current_streak} days in and still shy of Bronze tier—warming up the local Python environment just enough to keep CommitTracker polite before midnight GMT.",
+              "Bronze": f"Cleared Bronze tier at {current_streak} consecutive days with {late_pct}% of commits landing after 10 PM GMT—proof that stubbornness and clean validation splits outlast sleep.",
+              "Silver": f"{current_streak} consecutive days of commits while preaching strict validation and clean pipelines—yet {late_pct}% of your pushes happen past 10 PM GMT. Leading 100+ developers by day and mapping AST graphs at midnight is solid discipline, though logging off is not a breaking change.",
+              "Gold": f"Gold tier unlocked at {current_streak} consecutive days and {total_contribs} contributions in 2026—at this point GitHub owes you equity and your laptop fan deserves hazard pay."
           }
 
-          roast_text = fallbacks[tier_name]
+          roast_text = fallbacks[tier]
           try:
               ai_res = post_json("https://models.inference.ai.azure.com/chat/completions", {
                   "model": "gpt-4o-mini",
@@ -181,18 +185,18 @@ jobs:
                           "role": "system",
                           "content": (
                               "You write sharp, understated, dry-wit 2-sentence developer roasts for Faustina Afua Afriyie (Fausty099), "
-                              "a Data Science & ML Engineer and Technical PM in Accra, Ghana who leads 100+ student developers at MOONDOOG Technologies "
+                              "an AI & Machine Learning Engineer and Technical PM in Ghana who leads 100+ student developers at MOONDOOG Technologies "
                               "and builds ML pipelines (SILO, LLMOps telemetry, AST code graphs). "
-                              "Keep the tone calm, classic, observant, and recruiter-safe—never loud, slang-heavy, or cringe. "
-                              "Keep total length under 245 characters. Output ONLY the 2-sentence quote without outer quotation marks."
+                              "Match a calm, matter-of-fact, minimalist tone—no exclamation marks, no slang, recruiter-safe. "
+                              "Output ONLY the 2-sentence quote without outer quotation marks."
                           )
                       },
                       {
                           "role": "user",
                           "content": (
-                              f"Live metrics: Current streak = {current_streak} days (Longest = {longest_streak} days), "
+                              f"Live metrics: Current streak = {current_streak} days (Peak = {longest_streak} days), "
                               f"2026 contributions = {total_contribs} ({total_commits} commits, {total_prs} PRs), "
-                              f"Momentum Score = {momentum}/100, Active repo = {active_repo}, "
+                              f"Momentum = {momentum}/100, Active repo = {active_repo}, "
                               f"Late-night push ratio = {late_pct}%. Angle: {roast_angle}"
                           )
                       }
@@ -204,88 +208,40 @@ jobs:
           except Exception as e:
               print(f"Using fallback roast: {e}")
 
-          # 5. Wrap Roast Text Cleanly for SVG (Max 3 lines)
-          wrapped = textwrap.wrap(f'"{roast_text}"', width=92)[:3]
-          if len(wrapped) == 3 and not wrapped[-1].endswith('"'):
-              wrapped[-1] = wrapped[-1].rstrip(" .") + '..."'
+          day_word = "Day" if current_streak == 1 else "Days"
+          b_streak = flat_badge("Streak", f"{current_streak} {day_word}", "181717")
+          b_tier = flat_badge("CommitTracker", tier, tier_color)
+          b_momentum = flat_badge("Momentum", f"{momentum}/100", "181717")
+          b_focus = flat_badge("Focus", active_repo, "111827")
 
-          line1 = html.escape(wrapped[0]) if len(wrapped) > 0 else ""
-          line2 = html.escape(wrapped[1]) if len(wrapped) > 1 else ""
-          line3 = html.escape(wrapped[2]) if len(wrapped) > 2 else ""
+          wrap_block = "\n".join([
+              "<!-- WRAP:START -->",
+              f"![Streak]({b_streak})",
+              f"![Tier]({b_tier})",
+              f"![Momentum]({b_momentum})",
+              f"![Active Repo]({b_focus})",
+              "",
+              f"> *\"{roast_text}\"*",
+              "",
+              f"- **Streak & Tier** · `{current_streak} days` active (Peak: `{longest_streak} days`) · CommitTracker `{tier}`",
+              f"- **2026 Output** · `{total_contribs}` contributions (`{total_commits}` commits, `{total_prs}` PRs) · Momentum `{momentum}/100`",
+              f"- **Current Focus** · `{active_repo}` · `{late_pct}%` pushed after 10 PM GMT",
+              "<!-- WRAP:END -->"
+          ])
 
-          updated_at = datetime.now(timezone.utc).strftime("%d %b %Y · %H:%M UTC").upper()
-          bar_width = max(8, round((momentum / 100) * 140))
-          repo_display = html.escape(active_repo[:22])
+          with open("README.md", "r", encoding="utf-8") as f:
+              readme = f.read()
 
-          svg = f"""<svg width="840" height="308" viewBox="0 0 840 308" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <style>
-                .sans {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }}
-                .serif {{ font-family: Georgia, "Times New Roman", serif; }}
-                .mono {{ font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }}
-              </style>
-            </defs>
+          updated = re.sub(r"<!-- WRAP:START -->.*?<!-- WRAP:END -->", wrap_block, readme, flags=re.DOTALL)
 
-            <!-- Outer Obsidian Frame -->
-            <rect x="0.5" y="0.5" width="839" height="307" rx="12" fill="#0D1117" stroke="#30363D"/>
-
-            <!-- Header Bar -->
-            <text x="32" y="38" fill="#8B949E" font-size="11" font-weight="600" letter-spacing="1.6" class="sans">FAUSTY099  /  2026 ENGINEERING ARCHIVE</text>
-
-            <!-- Tier Pill (Top Right) -->
-            <rect x="652" y="20" width="156" height="26" rx="13" fill="#161B22" stroke="#30363D"/>
-            <circle cx="668" cy="33" r="3.5" fill="{accent}"/>
-            <text x="680" y="37" fill="#E6EDF3" font-size="10.5" font-weight="600" letter-spacing="1" class="mono">{tier_name}</text>
-
-            <line x1="32" y1="58" x2="808" y2="58" stroke="#21262D" stroke-width="1"/>
-
-            <!-- Column 1: Streak -->
-            <text x="32" y="86" fill="#8B949E" font-size="10.5" font-weight="600" letter-spacing="1.2" class="sans">CURRENT STREAK</text>
-            <text x="32" y="122" fill="#F0F6FC" font-size="30" font-weight="600" class="sans">{current_streak}<tspan font-size="16" fill="#8B949E" font-weight="400"> days</tspan></text>
-            <text x="32" y="144" fill="#8B949E" font-size="12" class="mono">Peak: {longest_streak}d · CommitTracker</text>
-
-            <line x1="224" y1="74" x2="224" y2="152" stroke="#21262D" stroke-width="1"/>
-
-            <!-- Column 2: 2026 Output -->
-            <text x="248" y="86" fill="#8B949E" font-size="10.5" font-weight="600" letter-spacing="1.2" class="sans">2026 CONTRIBUTIONS</text>
-            <text x="248" y="122" fill="#F0F6FC" font-size="30" font-weight="600" class="sans">{total_contribs}</text>
-            <text x="248" y="144" fill="#8B949E" font-size="12" class="mono">{total_commits} commits · {total_prs} PRs</text>
-
-            <line x1="440" y1="74" x2="440" y2="152" stroke="#21262D" stroke-width="1"/>
-
-            <!-- Column 3: Momentum Score -->
-            <text x="464" y="86" fill="#8B949E" font-size="10.5" font-weight="600" letter-spacing="1.2" class="sans">MOMENTUM SCORE</text>
-            <text x="464" y="122" fill="#F0F6FC" font-size="30" font-weight="600" class="sans">{momentum}<tspan font-size="16" fill="#8B949E" font-weight="400">/100</tspan></text>
-            <rect x="464" y="136" width="140" height="4" rx="2" fill="#21262D"/>
-            <rect x="464" y="136" width="{bar_width}" height="4" rx="2" fill="{accent}"/>
-
-            <line x1="632" y1="74" x2="632" y2="152" stroke="#21262D" stroke-width="1"/>
-
-            <!-- Column 4: Active Focus -->
-            <text x="654" y="86" fill="#8B949E" font-size="10.5" font-weight="600" letter-spacing="1.2" class="sans">ACTIVE FOCUS</text>
-            <text x="654" y="116" fill="#F0F6FC" font-size="14" font-weight="600" class="mono">{repo_display}</text>
-            <text x="654" y="144" fill="#8B949E" font-size="12" class="mono">{late_pct}% after 22:00 GMT</text>
-
-            <!-- Roast Editorial Panel -->
-            <rect x="32" y="168" width="776" height="114" rx="8" fill="#161B22" stroke="#21262D"/>
-            <text x="52" y="191" fill="#8B949E" font-size="10" font-weight="600" letter-spacing="1.4" class="sans">ADAPTIVE PROFILE ROAST  ·  CALIBRATED TO LIVE VELOCITY</text>
-            <text x="788" y="191" text-anchor="end" fill="#484F58" font-size="10" class="mono">{updated_at}</text>
-
-            <text x="52" y="218" fill="#E6EDF3" font-size="14" font-style="italic" class="serif">{line1}</text>
-            <text x="52" y="240" fill="#E6EDF3" font-size="14" font-style="italic" class="serif">{line2}</text>
-            <text x="52" y="262" fill="#E6EDF3" font-size="14" font-style="italic" class="serif">{line3}</text>
-          </svg>
-          """
-
-          os.makedirs("assets", exist_ok=True)
-          with open("assets/2026-wrap.svg", "w", encoding="utf-8") as f:
-              f.write(svg)
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write(updated)
           EOF
 
-      - name: Commit Updated SVG
+      - name: Commit Updated README
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add assets/2026-wrap.svg
-          git diff --staged --quiet || git commit -m "chore(profile): render live 2026 wrap svg"
+          git add README.md
+          git diff --staged --quiet || git commit -m "chore(profile): sync 2026 wrap & roast"
           git push
