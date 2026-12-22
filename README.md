@@ -32,12 +32,16 @@ AI and machine learning engineer focused on leak-free data pipelines, spatiotemp
 ### 2026 Wrap
 
 <!-- WRAP:START -->
-![CommitTracker](https://img.shields.io/badge/CommitTracker-Silver_%C2%B7_16d_Streak-43BFA0?style=flat-square&labelColor=111827)
+![Streak](https://img.shields.io/badge/Streak-5_Days-181717?style=flat-square&labelColor=24292F)
+![Tier](https://img.shields.io/badge/CommitTracker-Warming_Up-181717?style=flat-square&labelColor=24292F)
+![Momentum](https://img.shields.io/badge/Momentum-27/100-181717?style=flat-square&labelColor=24292F)
+![Active Repo](https://img.shields.io/badge/Focus-My--portfolio--V1-111827?style=flat-square&labelColor=24292F)
 
-- **2026 Log** · `640` contributions (`480` commits · `32` PRs) · Peak streak `24 days`
-- **Current Focus** · `llmops-rag-telemetry-pipeline` · `38%` of pushes after `22:00 GMT`
+> *"5 days in and still shy of Bronze tier—warming up the local Python environment just enough to keep CommitTracker polite before midnight GMT."*
 
-> *"Sixteen days straight on CommitTracker, mostly pushing Python pipelines and AST graphs past 10 PM on a Windows setup that's fighting for its life. Turns out 'strict validation' applies to everything except your sleep schedule."*
+- **Streak & Tier** · `5 days` active (Peak: `9 days`) · CommitTracker `Warming Up`
+- **2026 Output** · `130` contributions (`120` commits, `0` PRs) · Momentum `27/100`
+- **Current Focus** · `My-portfolio-V1` · `32%` pushed after 10 PM GMT
 <!-- WRAP:END -->
 
 ---
