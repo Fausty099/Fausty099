@@ -31,8 +31,8 @@ AI and machine learning engineer focused on building resilient data pipelines, s
 
 <!-- WRAP:START -->
 <p align="left">
-  <img src="https://img.shields.io/badge/CommitTracker-Silver_%C2%B7_16d_Streak-21262D?style=flat-square&labelColor=161B22" alt="CommitTracker Tier" />
-  <img src="https://img.shields.io/badge/Momentum-84%2F100-21262D?style=flat-square&labelColor=161B22" alt="Momentum Score" />
+  <img src="https://img.shields.io/badge/CommitTracker-Warming_Up_%C2%B7_5d-21262D?style=flat-square&labelColor=161B22" alt="CommitTracker Tier" />
+  <img src="https://img.shields.io/badge/Momentum-27/100-21262D?style=flat-square&labelColor=161B22" alt="Momentum Score" />
   <img src="https://img.shields.io/badge/Base-Accra_%C2%B7_GMT-21262D?style=flat-square&labelColor=161B22" alt="Location" />
 </p>
 
@@ -43,10 +43,10 @@ AI and machine learning engineer focused on building resilient data pipelines, s
   </tr>
   <tr>
     <td valign="top" width="44%">
-      • <b>Current Streak:</b> <code>16 days</code> (Best: <code>24 days</code>)<br/>
-      • <b>2026 Activity:</b> <code>640</code> contributions across commits & PRs<br/>
-      • <b>Active Repository:</b> <code>llmops-rag-telemetry-pipeline</code><br/>
-      • <b>After-Hours Commits:</b> <code>38%</code> pushed past 10 PM GMT
+      • <b>Current Streak:</b> <code>5 days</code> (Best: <code>9 days</code>)<br/>
+      • <b>2026 Activity:</b> <code>125</code> contributions (115 commits, 0 PRs)<br/>
+      • <b>Active Repository:</b> <code>My-portfolio-V1</code><br/>
+      • <b>After-Hours Commits:</b> <code>32%</code> pushed past 10 PM GMT
     </td>
     <td valign="top" width="56%">
       • <b>Applied ML & Research:</b> Spatiotemporal conflict modeling (<code>SILO</code>) and leak-free tabular pipelines<br/>
@@ -60,9 +60,9 @@ AI and machine learning engineer focused on building resilient data pipelines, s
 <br/>
 
 <!-- ROAST:START -->
-> **Profile Roast** · `Silver (16d)` · `84/100`
+> **Profile Roast** · `Warming Up (5d)` · `27/100`
 >
-> *"Sixteen straight days of green squares while claiming to build quiet, leak-free pipelines—yet 38% of your commits happen after 10 PM GMT while arguing with Windows execution policies. Leading 100+ developers by day and mapping AST dependency graphs at midnight is impressive, though logging off is not a breaking change."*
+> *"5 days in and still just shy of Bronze tier—warming up the local Python environment just enough to keep CommitTracker polite before midnight GMT."*
 >
 > <sub><i>Updated automatically every 6 hours from live commit velocity, streak tier, and late-night push logs.</i></sub>
 <!-- ROAST:END -->
