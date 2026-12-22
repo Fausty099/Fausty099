@@ -23,6 +23,52 @@ AI and machine learning engineer focused on building resilient data pipelines, s
 ![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Fausty099&theme=github-compact&hide_border=true)
 ---
 
+<br/>
+
+<details open>
+<summary><b>2026 Engineering Log & Profile Roast</b></summary>
+<br/>
+
+<!-- WRAP:START -->
+<p align="left">
+  <img src="https://img.shields.io/badge/CommitTracker-Silver_%C2%B7_16d_Streak-21262D?style=flat-square&labelColor=161B22" alt="CommitTracker Tier" />
+  <img src="https://img.shields.io/badge/Momentum-84%2F100-21262D?style=flat-square&labelColor=161B22" alt="Momentum Score" />
+  <img src="https://img.shields.io/badge/Base-Accra_%C2%B7_GMT-21262D?style=flat-square&labelColor=161B22" alt="Location" />
+</p>
+
+<table width="100%">
+  <tr>
+    <th align="left">2026 Telemetry</th>
+    <th align="left">Engineering & Leadership Focus</th>
+  </tr>
+  <tr>
+    <td valign="top" width="44%">
+      • <b>Current Streak:</b> <code>16 days</code> (Best: <code>24 days</code>)<br/>
+      • <b>2026 Activity:</b> <code>640</code> contributions across commits & PRs<br/>
+      • <b>Active Repository:</b> <code>llmops-rag-telemetry-pipeline</code><br/>
+      • <b>After-Hours Commits:</b> <code>38%</code> pushed past 10 PM GMT
+    </td>
+    <td valign="top" width="56%">
+      • <b>Applied ML & Research:</b> Spatiotemporal conflict modeling (<code>SILO</code>) and leak-free tabular pipelines<br/>
+      • <b>AI & Code Tooling:</b> Medallion RAG telemetry and AST dependency graph analysis (<code>ml-codebase-intel</code>)<br/>
+      • <b>Technical PM:</b> Leading 100+ student builders at MOONDOOG Technologies
+    </td>
+  </tr>
+</table>
+<!-- WRAP:END -->
+
+<br/>
+
+<!-- ROAST:START -->
+> **Profile Roast** · `Silver (16d)` · `84/100`
+>
+> *"Sixteen straight days of green squares while claiming to build quiet, leak-free pipelines—yet 38% of your commits happen after 10 PM GMT while arguing with Windows execution policies. Leading 100+ developers by day and mapping AST dependency graphs at midnight is impressive, though logging off is not a breaking change."*
+>
+> <sub><i>Updated automatically every 6 hours from live commit velocity, streak tier, and late-night push logs.</i></sub>
+<!-- ROAST:END -->
+
+</details>
+
 ### Tech Stack
 
 **Languages & AI / ML**                                           
