@@ -26,47 +26,11 @@ AI and machine learning engineer focused on building resilient data pipelines, s
 <br/>
 
 <details open>
-<summary><b>2026 Engineering Log & Profile Roast</b></summary>
+<summary><b>2026 Engineering Wrap & Live Roast</b></summary>
 <br/>
-
-<!-- WRAP:START -->
-<p align="left">
-  <img src="https://img.shields.io/badge/CommitTracker-Warming_Up_%C2%B7_5d-21262D?style=flat-square&labelColor=161B22" alt="CommitTracker Tier" />
-  <img src="https://img.shields.io/badge/Momentum-27/100-21262D?style=flat-square&labelColor=161B22" alt="Momentum Score" />
-  <img src="https://img.shields.io/badge/Base-Accra_%C2%B7_GMT-21262D?style=flat-square&labelColor=161B22" alt="Location" />
+<p align="center">
+  <img src="./assets/2026-wrap.svg" alt="Fausty099 2026 Engineering Wrap & Live Roast" width="100%" />
 </p>
-
-<table width="100%">
-  <tr>
-    <th align="left">2026 Telemetry</th>
-    <th align="left">Engineering & Leadership Focus</th>
-  </tr>
-  <tr>
-    <td valign="top" width="44%">
-      • <b>Current Streak:</b> <code>5 days</code> (Best: <code>9 days</code>)<br/>
-      • <b>2026 Activity:</b> <code>125</code> contributions (115 commits, 0 PRs)<br/>
-      • <b>Active Repository:</b> <code>My-portfolio-V1</code><br/>
-      • <b>After-Hours Commits:</b> <code>32%</code> pushed past 10 PM GMT
-    </td>
-    <td valign="top" width="56%">
-      • <b>Applied ML & Research:</b> Spatiotemporal conflict modeling (<code>SILO</code>) and leak-free tabular pipelines<br/>
-      • <b>AI & Code Tooling:</b> Medallion RAG telemetry and AST dependency graph analysis (<code>ml-codebase-intel</code>)<br/>
-      • <b>Technical PM:</b> Leading 100+ student builders at MOONDOOG Technologies
-    </td>
-  </tr>
-</table>
-<!-- WRAP:END -->
-
-<br/>
-
-<!-- ROAST:START -->
-> **Profile Roast** · `Warming Up (5d)` · `27/100`
->
-> *"5 days in and still just shy of Bronze tier—warming up the local Python environment just enough to keep CommitTracker polite before midnight GMT."*
->
-> <sub><i>Updated automatically every 6 hours from live commit velocity, streak tier, and late-night push logs.</i></sub>
-<!-- ROAST:END -->
-
 </details>
 
 ### Tech Stack
