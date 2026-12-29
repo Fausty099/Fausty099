@@ -32,15 +32,15 @@ AI and machine learning engineer focused on leak-free data pipelines, spatiotemp
 ### 2026 Wrap
 
 <!-- WRAP:START -->
-![Streak](https://img.shields.io/badge/Streak-10_Days-181717?style=flat-square&labelColor=24292F)
-![Tier](https://img.shields.io/badge/CommitTracker-Bronze-111827?style=flat-square&labelColor=24292F)
-![Momentum](https://img.shields.io/badge/Momentum-39/100-181717?style=flat-square&labelColor=24292F)
+![Streak](https://img.shields.io/badge/Streak-0_Days-181717?style=flat-square&labelColor=24292F)
+![Tier](https://img.shields.io/badge/CommitTracker-Idle-181717?style=flat-square&labelColor=24292F)
+![Momentum](https://img.shields.io/badge/Momentum-24/100-181717?style=flat-square&labelColor=24292F)
 ![Active Repo](https://img.shields.io/badge/Focus-bash--scripting--projects-111827?style=flat-square&labelColor=24292F)
 
-> *"Cleared Bronze tier at 10 consecutive days with 97% of commits landing after 10 PM GMT—proof that stubbornness and clean validation splits outlast sleep."*
+> *"Streak sitting at 0 day(s) while claiming to build resilient ML workflows—bash-scripting-projects appears to be on quiet mode while you tell yourself tomorrow is Day 1."*
 
-- **Streak & Tier** · `10 days` active (Peak: `10 days`) · CommitTracker `Bronze`
-- **2026 Output** · `245` contributions (`234` commits, `0` PRs) · Momentum `39/100`
+- **Streak & Tier** · `0 days` active (Peak: `10 days`) · CommitTracker `Idle`
+- **2026 Output** · `245` contributions (`234` commits, `0` PRs) · Momentum `24/100`
 - **Current Focus** · `bash-scripting-projects` · `97%` pushed after 10 PM GMT
 <!-- WRAP:END -->
 
