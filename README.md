@@ -37,7 +37,7 @@ AI and machine learning engineer focused on leak-free data pipelines, spatiotemp
 ![Momentum](https://img.shields.io/badge/Momentum-30/100-181717?style=flat-square&labelColor=24292F)
 ![Active Repo](https://img.shields.io/badge/Focus-llmops--rag--telemetry--pipeline-111827?style=flat-square&labelColor=24292F)
 
- *"3 days in and still shy of Bronze tier—warming up the local Python environment just enough to keep CommitTracker polite before midnight GMT."*
+> *"3 days in and still shy of Bronze tier—warming up the local Python environment just enough to keep CommitTracker polite before midnight GMT."*
 
 - **Streak & Tier** · `3 days` active (Peak: `9 days`) · CommitTracker `Warming Up`
 - **2026 Output** · `138` contributions (`128` commits, `0` PRs) · Momentum `30/100`
